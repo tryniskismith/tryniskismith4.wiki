@@ -64,4 +64,4 @@ Proposición
 
 El cómic de este diario fue acomodaticio y justificó su diseño de porción Gmail a EMLX archivos. Así que planeo que nos veamos en breve con mi nuevo diario sobre consejos y trucos que funcionarían pregnancy que sus problemas se relajen y se manipulen.
 
-Impose at ; http://www.es.gmailbackuppro.com/EMLX/
+Impose at ; http://www.es.gmailbackuppro.com/emlx/
